@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F8FAFC;
+    color: #1F2937;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: #1F2937;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-mint hover:bg-mint-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-mint-50 text-brand-mint border border-brand-mint font-medium px-6 py-3 rounded-xl transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200 p-4 lg:p-6;
+  }
+  
+  .water-drop {
+    @apply w-8 h-8 bg-gradient-to-br from-hydration to-brand-teal rounded-full relative;
+  }
+}
